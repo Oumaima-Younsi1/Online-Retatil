@@ -1,0 +1,78 @@
+[0m20:59:54.800425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDA5D7F9B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDA70F0680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDA9116C30>]}
+
+
+============================== 20:59:54.819432 | a96731a0-4e23-444f-9b74-f033a90ceb3e ==============================
+[0m20:59:54.819432 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:59:54.822429 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init online_retail_dbt', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m20:59:54.825421 [debug] [MainThread]: Tracking: tracking
+[0m20:59:55.009433 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\user\.dbt
+[0m20:59:55.019422 [debug] [MainThread]: Starter project path: C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\include\starter_project
+[0m20:59:55.095428 [info ] [MainThread]: Setting up your profile.
+[0m21:03:23.604182 [info ] [MainThread]: Profile online_retail_dbt written to C:\Users\user\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m21:03:23.637967 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m21:03:23.645921 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m21:03:23.647919 [info ] [MainThread]: python version: 3.12.10
+[0m21:03:23.648916 [info ] [MainThread]: python path: C:\Users\user\AppData\Local\Programs\Python\Python312\python.exe
+[0m21:03:23.649915 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:03:23.738096 [info ] [MainThread]: Using profiles dir at C:\Users\user\.dbt
+[0m21:03:23.738096 [info ] [MainThread]: Using profiles.yml file at C:\Users\user\.dbt\profiles.yml
+[0m21:03:23.739060 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\Desktop\OnlineRetailBI\online_retail_dbt\dbt_project.yml
+[0m21:03:23.741046 [info ] [MainThread]: adapter type: postgres
+[0m21:03:23.742031 [info ] [MainThread]: adapter version: 1.11.0
+[0m21:03:23.878356 [info ] [MainThread]: Configuration:
+[0m21:03:23.880358 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:03:23.881355 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:03:23.882354 [info ] [MainThread]: Required dependencies:
+[0m21:03:23.882354 [debug] [MainThread]: Executing "git --help"
+[0m21:03:23.959447 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:03:23.960474 [debug] [MainThread]: STDERR: "b''"
+[0m21:03:23.961411 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:03:23.962418 [info ] [MainThread]: Connection:
+[0m21:03:23.963418 [info ] [MainThread]:   host: localhost
+[0m21:03:23.964525 [info ] [MainThread]:   port: 5433
+[0m21:03:23.965494 [info ] [MainThread]:   user: postgres
+[0m21:03:23.965494 [info ] [MainThread]:   database: online_retail_dw
+[0m21:03:23.966473 [info ] [MainThread]:   schema: analytics
+[0m21:03:23.966473 [info ] [MainThread]:   connect_timeout: 10
+[0m21:03:23.966473 [info ] [MainThread]:   role: None
+[0m21:03:23.967471 [info ] [MainThread]:   search_path: None
+[0m21:03:23.967471 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:03:23.968428 [info ] [MainThread]:   sslmode: None
+[0m21:03:23.968428 [info ] [MainThread]:   sslcert: None
+[0m21:03:23.968428 [info ] [MainThread]:   sslkey: None
+[0m21:03:23.969553 [info ] [MainThread]:   sslrootcert: None
+[0m21:03:23.969553 [info ] [MainThread]:   application_name: dbt
+[0m21:03:23.970558 [info ] [MainThread]:   autocommit: False
+[0m21:03:23.971731 [info ] [MainThread]:   retries: 1
+[0m21:03:23.973753 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m21:03:24.301028 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:03:28.553031 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:03:28.553031 [debug] [MainThread]: On debug: select 1 as id
+[0m21:03:28.554029 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:03:28.628058 [debug] [MainThread]: SQL status: SELECT 1 in 0.074 seconds
+[0m21:03:28.629057 [debug] [MainThread]: On debug: Close
+[0m21:03:28.629057 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:03:28.630041 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:03:28.631052 [info ] [MainThread]: Your new dbt project "online_retail_dbt" was created!
+Initialized new project in C:\Users\user\Desktop\OnlineRetailBI\online_retail_dbt\online_retail_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:03:28.633046 [debug] [MainThread]: Command `dbt init` succeeded at 21:03:28.633046 after 214.64 seconds
+[0m21:03:28.634094 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:03:28.635094 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDA8561EE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDAB1A3C80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CDAB014650>]}
+[0m21:03:28.636095 [debug] [MainThread]: Flushing usage events
+[0m21:03:30.684269 [debug] [MainThread]: An error was encountered while trying to flush usage events
